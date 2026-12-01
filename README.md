@@ -2,6 +2,8 @@
 
 **IssueFlow** is a full-stack project management platform for teams. It combines workspaces with role-based access, Kanban boards, real-time comments and an AI assistant, on a backend built to run on free hosting: rate limited, cached and secured.
 
+**Live demo:** [issueflow-nine.vercel.app](https://issueflow-nine.vercel.app/)
+
 ![React](https://img.shields.io/badge/React-19-20232a?logo=react) ![Vite](https://img.shields.io/badge/Vite-7-646cff?logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-4-38bdf8?logo=tailwindcss&logoColor=white) ![Node](https://img.shields.io/badge/Node.js-20+-5fa04e?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-5-000000?logo=express) ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47a248?logo=mongodb&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-4-010101?logo=socketdotio)
 
 ## Contents
